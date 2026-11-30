@@ -18,22 +18,23 @@ redirect_from:
 
 Shengye Tao · 2026 · arXiv 预印本
 
+参数上的梯度流，什么时候能在网络所表示的对象上形成一个自洽的动力学？只有平衡初始化能做到闭合，而闭合后的动力学是唯一的平方根流。
+
 [arXiv:2610.27474](https://arxiv.org/abs/2610.27474) · [PDF](https://arxiv.org/pdf/2610.27474)
 
 ### Persistent Depth Ordering amid Shifting Block-Bypass Responses in Language Model Pretraining
 
 Shengye Tao, Yinzhu Cheng, Haihua Xie · 2026 · arXiv 预印本
 
+旁路某一层时效应更大，并不等于模型更依赖这一层：在预训练过程中，各层的响应大小不断变化，但深度上的先后次序始终稳定。
+
 [arXiv:2610.01165](https://arxiv.org/abs/2610.01165) · [PDF](https://arxiv.org/pdf/2610.01165)
 
 ## 当前方向
 
-我目前主要关注四类问题：
-
-- 学习理论与模型行为
-- 量化交易与序贯决策
+- 训练如何塑造神经网络的内部结构：训练动力学与可解释性
 - 认知改造与人机协作
-- AI Agent / Research Harness
+- 研究工具：让科研过程可追踪、可审计的 AI 智能体
 
 ## 当前研究
 

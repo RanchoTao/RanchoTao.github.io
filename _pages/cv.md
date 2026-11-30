@@ -15,7 +15,7 @@ Beijing, China · [RanchoTao@gmail.com](mailto:RanchoTao@gmail.com) · [GitHub](
 
 ## Profile
 
-I am an undergraduate researcher and builder working across learning theory, quantitative trading, cognitive augmentation, and AI agents / research harnesses. I am particularly interested in turning open-ended research and decision problems into reproducible experiments, auditable workflows, and working systems.
+I am an undergraduate researcher and builder working on training dynamics and interpretability of neural networks, cognitive augmentation, and AI research harnesses. I am particularly interested in turning open-ended research and decision problems into reproducible experiments, auditable workflows, and working systems.
 
 ## Current Roles
 

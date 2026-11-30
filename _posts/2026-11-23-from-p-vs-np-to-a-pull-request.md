@@ -1,5 +1,5 @@
 ---
-title: "从“证明 P=NP”到一个被批准的 PR"
+title: "一个被批准的 Lean 形式化 PR：一次用 AI 冲击 P vs NP 的复盘"
 date: 2026-11-23
 permalink: /posts/2026/11/from-p-vs-np-to-a-pull-request/
 lang: zh

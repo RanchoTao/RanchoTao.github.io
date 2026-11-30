@@ -24,11 +24,6 @@ nav_key: projects
     <p><a href="https://github.com/RanchoTao/RanchoResearch">GitHub</a></p>
   </article>
   <article>
-    <h3>Ripple-Quant</h3>
-    <p>点时间（point-in-time）量化研究基础设施：由有限因子文法生成候选，使用可交易的前向收益标签，以 IC、HAC 推断、FDR 控制与稳定性检验筛选，配合 walk-forward 基线模型；每一次试验完整记账，样本外数据锁定不动。</p>
-    <p>代码私有，可在面试中演示。</p>
-  </article>
-  <article>
     <h3>丘先生的数学世界</h3>
     <p>为丘成桐先生制作的非官方数学主题网站，以作品与人生为线索，介绍他的主要数学贡献。</p>
     <p><a href="https://masteryau.com">访问网站</a></p>

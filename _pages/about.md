@@ -14,9 +14,9 @@ redirect_from:
   <h1 data-scroll-title>Shengye Tao</h1>
   <p class="home-subtitle">Undergraduate in Mathematics &amp; AI, BIMSA</p>
   <p>
-    I work on learning theory, quantitative trading, cognitive augmentation, and AI agents / harnesses.
-    I aim to turn theoretical questions, experimental workflows, and real-world tasks into reproducible,
-    evaluable, and continuously improvable research and engineering systems.
+    I study how training shapes what happens inside neural networks: from the theory of gradient-flow
+    dynamics to the interpretability of language models across pretraining.
+    In the longer run, I want to turn this kind of understanding into tools that augment human cognition.
   </p>
   <p class="home-actions">
     <a class="btn btn--primary" href="https://github.com/RanchoTao">GitHub</a>
@@ -45,25 +45,27 @@ redirect_from:
   </article>
 </div>
 
-## Research & Engineering
+## Research
 
 <div class="work-grid">
   <article class="work-card research-card">
-    <h3>Learning Theory</h3>
-    <p class="work-title">When Parameter Gradient Flows Close in Representation Space</p>
-    <p class="artifact-links"><a href="https://arxiv.org/abs/2610.27474">arXiv:2610.27474</a> · <a href="https://arxiv.org/pdf/2610.27474">PDF</a></p>
+    <h3>Interpretability · Pretraining</h3>
     <p class="work-title">Persistent Depth Ordering amid Shifting Block-Bypass Responses in Language Model Pretraining</p>
-    <p class="artifact-links"><a href="https://arxiv.org/abs/2610.01165">arXiv:2610.01165</a> · <a href="https://arxiv.org/pdf/2610.01165">PDF</a></p>
+    <p>Shengye Tao, Yinzhu Cheng, Haihua Xie · 2026 · Preprint</p>
+    <p>A larger effect when a block is bypassed does not mean the model relies on that block more: response sizes shift across pretraining, while the depth ordering stays persistent.</p>
+    <p class="artifact-links"><a href="https://arxiv.org/abs/2610.01165">arXiv</a> · <a href="https://arxiv.org/pdf/2610.01165">PDF</a></p>
   </article>
   <article class="work-card research-card">
-    <h3>Quantitative Trading</h3>
-    <p class="work-title">Ripple Quant</p>
-    <p><a href="https://github.com/RanchoTao/Ripple-Quant">GitHub</a></p>
+    <h3>Training Dynamics · Theory</h3>
+    <p class="work-title">When Parameter Gradient Flows Close in Representation Space</p>
+    <p>Shengye Tao · 2026 · Preprint</p>
+    <p>When does gradient flow on parameters induce a self-contained dynamics on what the network represents? Only balanced initialization closes, and the closed dynamics is a unique square-root flow.</p>
+    <p class="artifact-links"><a href="https://arxiv.org/abs/2610.27474">arXiv</a> · <a href="https://arxiv.org/pdf/2610.27474">PDF</a></p>
   </article>
   <article class="work-card research-card">
     <h3>Cognitive Augmentation</h3>
     <p class="work-title">Visual Deadline</p>
-    <p>A cognitive-augmentation system for long-term goals, deadlines, and attention management.</p>
+    <p>A live planning product that combines importance, deadlines, and remaining work into an explainable priority, and learns each user's value ordering from the choices they actually make.</p>
     <p class="artifact-links"><a href="https://visualdeadline.com">Website</a> · <a href="https://github.com/RanchoTao/Visual-Deadline">GitHub</a></p>
   </article>
 </div>
@@ -85,27 +87,3 @@ redirect_from:
   {% endif %}
 </section>
 
-## Experience
-
-<div class="activity-list">
-  <article class="activity-item">
-    <p class="activity-meta">Oct 2026 · Academic Forum</p>
-    <h3>Nobel Heroes Forum 2026</h3>
-    <p>Nanyang Technological University, Singapore. Discussions covered AI for Science, scientific discovery, and future health. <a href="https://event.ntu.edu.sg/nobel-heroes-forum-2026-ntu-singapore">Event page</a></p>
-  </article>
-  <article class="activity-item">
-    <p class="activity-meta">Sep 2026 · Participant</p>
-    <h3>HiYouth Hackathon</h3>
-    <p>Worked in a short-cycle AI product-development setting and continued iterating on the resulting prototype.</p>
-  </article>
-  <article class="activity-item">
-    <p class="activity-meta">Jul 2026 · Participant</p>
-    <h3>Peking University Machine Learning Workshop</h3>
-    <p>Participated in academic talks and discussions on machine learning, research practice, and future directions.</p>
-  </article>
-  <article class="activity-item">
-    <p class="activity-meta">Jun 2026 · Participant</p>
-    <h3>Tsinghua Qiuzhen / YMSC AI Summer School</h3>
-    <p>Attended lectures and discussions on generative models, diffusion models, and mathematical perspectives on modern AI.</p>
-  </article>
-</div>

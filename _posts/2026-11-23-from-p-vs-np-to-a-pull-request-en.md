@@ -1,5 +1,5 @@
 ---
-title: "From “Let's Prove P = NP” to an Approved Pull Request"
+title: "An Approved Lean Pull Request, and What an AI-Driven Attempt at P vs NP Taught Me"
 date: 2026-11-23
 permalink: /posts/2026/11/from-p-vs-np-to-a-pull-request-en/
 lang: en

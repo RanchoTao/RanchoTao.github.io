@@ -20,22 +20,23 @@ redirect_from:
 
 Shengye Tao · 2026 · arXiv preprint
 
+When does gradient flow on parameters induce a self-contained dynamics on what the network represents? Only balanced initialization closes, and the closed dynamics is a unique square-root flow.
+
 [arXiv:2610.27474](https://arxiv.org/abs/2610.27474) · [PDF](https://arxiv.org/pdf/2610.27474)
 
 ### Persistent Depth Ordering amid Shifting Block-Bypass Responses in Language Model Pretraining
 
 Shengye Tao, Yinzhu Cheng, Haihua Xie · 2026 · arXiv preprint
 
+A larger effect when a block is bypassed does not mean the model relies on that block more: response sizes shift across pretraining, while the depth ordering stays persistent.
+
 [arXiv:2610.01165](https://arxiv.org/abs/2610.01165) · [PDF](https://arxiv.org/pdf/2610.01165)
 
 ## Current Directions
 
-I currently focus on four connected areas:
-
-- Learning theory and model behavior
-- Quantitative trading and sequential decision-making
+- How training shapes the internal structure of neural networks: training dynamics and interpretability
 - Cognitive augmentation and human–AI collaboration
-- AI agents / research harnesses
+- Research harnesses: AI agents that make research traceable and auditable
 
 ## Ongoing Research
 

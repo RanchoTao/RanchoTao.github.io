@@ -14,8 +14,8 @@ redirect_from:
   <h1 data-scroll-title>陶圣叶</h1>
   <p class="home-subtitle">数学与人工智能方向本科生，BIMSA</p>
   <p>
-    我关注学习理论、量化交易、认知改造与 AI Agent / Harness。
-    我希望把理论问题、实验流程与实际工作组织成可复现、可评估、可持续迭代的研究与工程系统。
+    我研究训练如何塑造神经网络的内部：从梯度流动力学的理论，到语言模型在预训练过程中的可解释性。
+    更长远地，我希望把这种理解变成增强人类认知的工具。
   </p>
   <p class="home-actions">
     <a class="btn btn--primary" href="https://github.com/RanchoTao">GitHub</a>
@@ -44,50 +44,28 @@ redirect_from:
   </article>
 </div>
 
-## 研究与工程
+## 研究
 
 <div class="work-grid">
   <article class="work-card research-card">
-    <h3>学习理论</h3>
-    <p class="work-title">When Parameter Gradient Flows Close in Representation Space</p>
-    <p class="artifact-links"><a href="https://arxiv.org/abs/2610.27474">arXiv:2610.27474</a> · <a href="https://arxiv.org/pdf/2610.27474">PDF</a></p>
+    <h3>可解释性 · 预训练</h3>
     <p class="work-title">Persistent Depth Ordering amid Shifting Block-Bypass Responses in Language Model Pretraining</p>
-    <p class="artifact-links"><a href="https://arxiv.org/abs/2610.01165">arXiv:2610.01165</a> · <a href="https://arxiv.org/pdf/2610.01165">PDF</a></p>
+    <p>Shengye Tao, Yinzhu Cheng, Haihua Xie · 2026 · 预印本</p>
+    <p>旁路某一层时效应更大，并不等于模型更依赖这一层：在预训练过程中，各层的响应大小不断变化，但深度上的先后次序始终稳定。</p>
+    <p class="artifact-links"><a href="https://arxiv.org/abs/2610.01165">arXiv</a> · <a href="https://arxiv.org/pdf/2610.01165">PDF</a></p>
   </article>
   <article class="work-card research-card">
-    <h3>量化交易</h3>
-    <p class="work-title">Ripple Quant</p>
-    <p><a href="https://github.com/RanchoTao/Ripple-Quant">GitHub</a></p>
+    <h3>训练动力学 · 理论</h3>
+    <p class="work-title">When Parameter Gradient Flows Close in Representation Space</p>
+    <p>Shengye Tao · 2026 · 预印本</p>
+    <p>参数上的梯度流，什么时候能在网络所表示的对象上形成一个自洽的动力学？只有平衡初始化能做到闭合，而闭合后的动力学是唯一的平方根流。</p>
+    <p class="artifact-links"><a href="https://arxiv.org/abs/2610.27474">arXiv</a> · <a href="https://arxiv.org/pdf/2610.27474">PDF</a></p>
   </article>
   <article class="work-card research-card">
     <h3>认知改造</h3>
     <p class="work-title">Visual Deadline</p>
-    <p>面向长期目标、截止日期与注意力管理的认知改造系统。</p>
+    <p>已上线的规划产品：把重要性、截止日期与剩余工作量合成为可解释的优先级，并从用户的真实选择中学习每个人的价值排序。</p>
     <p class="artifact-links"><a href="https://visualdeadline.com">访问网站</a> · <a href="https://github.com/RanchoTao/Visual-Deadline">GitHub</a></p>
   </article>
 </div>
 
-## 经历
-
-<div class="activity-list">
-  <article class="activity-item">
-    <p class="activity-meta">2026.10 · 学术论坛</p>
-    <h3>Nobel Heroes Forum 2026</h3>
-    <p>南洋理工大学，新加坡。论坛涵盖 AI for Science、科学发现及未来健康等议题。<a href="https://event.ntu.edu.sg/nobel-heroes-forum-2026-ntu-singapore">活动页面</a></p>
-  </article>
-  <article class="activity-item">
-    <p class="activity-meta">2026.09 · 参与者</p>
-    <h3>HiYouth Hackathon</h3>
-    <p>参与短周期 AI 产品开发与团队协作，并继续推进相关原型。</p>
-  </article>
-  <article class="activity-item">
-    <p class="activity-meta">2026.07 · 参与者</p>
-    <h3>北京大学机器学习 Workshop</h3>
-    <p>参加机器学习相关学术报告与讨论，拓展对科研实践和研究方向的理解。</p>
-  </article>
-  <article class="activity-item">
-    <p class="activity-meta">2026.06 · 参与者</p>
-    <h3>清华大学求真书院 / 丘成桐数学科学中心人工智能暑期学校</h3>
-    <p>参加关于生成模型、扩散模型及现代人工智能数学视角的课程与讨论。</p>
-  </article>
-</div>
