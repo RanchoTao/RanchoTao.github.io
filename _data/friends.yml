@@ -1,0 +1,8 @@
+# Friend links shown on /links/ and /zh/links/.
+# Each entry:
+#   - name: Display name
+#     url: https://example.com
+#     avatar: https://example.com/avatar.png   # optional, never a greyscale photo
+#     desc_zh: 一句话中文介绍
+#     desc_en: One-line English description
+[]

@@ -1,0 +1,21 @@
+{% assign lang = include.lang | default: 'en' %}
+{% if site.data.friends and site.data.friends.size > 0 %}
+<div class="friend-list">
+  {% for f in site.data.friends %}
+  <a class="friend-card" href="{{ f.url }}" target="_blank" rel="noopener">
+    {% if f.avatar %}
+    <img class="friend-card__avatar" src="{{ f.avatar }}" alt="" loading="lazy">
+    {% else %}
+    <span class="friend-card__avatar friend-card__avatar--text" aria-hidden="true">{{ f.name | slice: 0 }}</span>
+    {% endif %}
+    <span class="friend-card__body">
+      <span class="friend-card__name">{{ f.name }}</span>
+      <span class="friend-card__desc">{% if lang == 'zh' %}{{ f.desc_zh | default: f.desc_en }}{% else %}{{ f.desc_en | default: f.desc_zh }}{% endif %}</span>
+      <span class="friend-card__url">{{ f.url | remove: 'https://' | remove: 'http://' | remove_last: '/' }}</span>
+    </span>
+  </a>
+  {% endfor %}
+</div>
+{% else %}
+<p class="friend-empty">{% if lang == 'zh' %}友链正在整理中。{% else %}Links are coming soon.{% endif %}</p>
+{% endif %}

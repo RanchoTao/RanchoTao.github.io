@@ -749,3 +749,65 @@ input, textarea, select { color: var(--text-primary); background: var(--surface)
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
 }
+
+/* Status label on project cards (archive layout) */
+.archive .project-list .work-status {
+  margin: 0 0 0.6rem;
+  color: var(--text-muted);
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.archive .project-list .work-status + h3 { margin-top: 0; }
+
+/* Friend links */
+.friend-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(#{"min(100%, 16rem)"}, 1fr));
+  gap: 1rem;
+  margin: 1rem 0 2rem;
+}
+.archive a.friend-card {
+  display: flex;
+  gap: 0.9rem;
+  align-items: center;
+  min-width: 0;
+  padding: 1rem 1.1rem;
+  background: var(--panel-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 160ms ease, background-color 160ms ease;
+}
+.archive a.friend-card:hover { background: var(--panel-bg-hover); border-color: var(--border-strong); }
+.friend-card__avatar {
+  flex: 0 0 3rem;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.friend-card__avatar--text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--panel-bg-hover);
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+  font-weight: 600;
+}
+.friend-card__body { display: flex; flex-direction: column; min-width: 0; }
+.friend-card__name { color: var(--text-primary); font-weight: 600; }
+.friend-card__desc { color: var(--text-secondary); font-size: 0.875rem; line-height: 1.5; }
+.friend-card__url { color: var(--text-muted); font-size: 0.75rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.friend-empty { color: var(--text-muted); }
+.archive .friend-self {
+  padding: 1rem 1.2rem;
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius);
+}
+.archive .friend-self p { margin: 0.2rem 0; font-size: 0.9375rem; }
