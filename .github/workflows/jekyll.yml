@@ -17,6 +17,17 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      # Every post must have its own cover image; a post without one blocks the deploy.
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Check post images
+        run: |
+          pip install --quiet pillow pyyaml
+          python tools/check_post_images.py
+
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:

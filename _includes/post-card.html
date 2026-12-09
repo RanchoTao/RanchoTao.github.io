@@ -10,7 +10,7 @@
   <div class="post-card__media">
     <img
       src="{% if card_image contains '://' %}{{ card_image }}{% else %}{{ card_image | relative_url }}{% endif %}"
-      alt="{% if card_lang == 'zh' %}《{{ card_title | escape }}》的封面图{% else %}Cover image for {{ card_title | escape }}{% endif %}"
+      alt="{% if card_post.header.teaser_alt %}{{ card_post.header.teaser_alt | escape }}{% elsif card_lang == 'zh' %}《{{ card_title | escape }}》的封面图{% else %}Cover image for {{ card_title | escape }}{% endif %}"
       loading="lazy"
       decoding="async"
       onload="this.classList.add('is-loaded')"

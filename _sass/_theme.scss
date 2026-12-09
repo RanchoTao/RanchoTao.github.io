@@ -812,3 +812,24 @@ input, textarea, select { color: var(--text-primary); background: var(--surface)
 }
 .archive .friend-self p { margin: 0.2rem 0; font-size: 0.9375rem; }
 .archive .friend-self__copy { margin-top: 0.8rem; }
+
+/* Post cover: every note opens with its own image (same file as its card) */
+.page__cover {
+  display: block;
+  margin: 0.25rem 0 2rem;
+}
+.page__cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: var(--radius);
+  background: var(--surface-hover);
+}
+.page__cover figcaption {
+  margin: 0.7rem 0 0;
+  font-family: var(--font-sans);
+  line-height: 1.65;
+}

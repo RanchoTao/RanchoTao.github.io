@@ -1,0 +1,20 @@
+{% comment %}
+  Cover image at the top of a post (the same image as its card).
+  Every post must have one: see AGENTS.md and tools/check_post_images.py.
+{% endcomment %}
+{% assign cover = page.header.teaser %}
+{% if page.collection == 'posts' and cover %}{% unless page.header.image or page.header.overlay_image %}
+  {% assign cover_title = page.title | markdownify | strip_html | strip_newlines %}
+  <figure class="page__cover">
+    <img
+      src="{% if cover contains '://' %}{{ cover }}{% else %}{{ cover | relative_url }}{% endif %}"
+      alt="{% if page.header.teaser_alt %}{{ page.header.teaser_alt | escape }}{% elsif page.lang == 'zh' %}《{{ cover_title | escape }}》的封面图{% else %}Cover image for {{ cover_title | escape }}{% endif %}"
+      width="1600"
+      height="900"
+      decoding="async"
+      fetchpriority="high">
+    {% if page.header.teaser_caption %}
+      <figcaption>{{ page.header.teaser_caption | markdownify | remove: "<p>" | remove: "</p>" | strip }}</figcaption>
+    {% endif %}
+  </figure>
+{% endunless %}{% endif %}

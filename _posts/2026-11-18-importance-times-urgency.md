@@ -10,6 +10,10 @@ tags:
   - 优先级
   - 建模
 excerpt: "紧急度不该只看离截止还有几天，而应该看剩下的时间够不够做完。这篇记录排序模型 v2 的设计，以及它翻过的三次车。"
+header:
+  teaser: /images/posts/importance-times-urgency-cover.webp
+  teaser_alt: "以紧急度 U 为横轴、重要性 I 为纵轴的平面上，一族双曲线从左下的紫色渐变到右上的金色；散落的任务点里，右上角三个被圈出，标为 1、2、3。"
+  teaser_caption: "封面（示意）：在重要性 × 紧急度的平面上，优先级相同的点连成双曲线 I·U = c，越靠右上越该先做。"
 ---
 
 [Visual Deadline](https://ranchotao.com/zh/projects/)（VD）是我从 2026 年 4 月开始做的任务系统。最初做它，是因为我发现自己压力越大越喜欢往清单里加任务，需要一个外部系统替我判断“现在先做什么”。

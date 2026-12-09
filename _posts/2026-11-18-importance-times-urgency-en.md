@@ -10,6 +10,10 @@ tags:
   - Prioritization
   - Modeling
 excerpt: "Urgency should not depend on how many days are left, but on whether the time left is enough to finish. Notes on the v2 ranking model and the three ways it broke."
+header:
+  teaser: /images/posts/importance-times-urgency-cover.webp
+  teaser_alt: "A plane with urgency U on the horizontal axis and importance I on the vertical axis. A family of hyperbolas shades from purple at the bottom left to gold at the top right; among scattered task dots, the three at the top right are circled and numbered 1, 2 and 3."
+  teaser_caption: "Cover (schematic): on the importance × urgency plane, points of equal priority lie on hyperbolas I·U = c. The further up and to the right, the sooner it should be done."
 ---
 
 [Visual Deadline](/projects/) (VD) is a task system I have been building since April 2026. I started it because I noticed that the more pressure I am under, the more tasks I add to my list. I needed an external system to decide "what should I do now" for me.

@@ -9,6 +9,10 @@ tags:
   - Work log
   - Projects
 excerpt: "I did a fair amount of work over the past month and wrote almost none of it down. Here is a short catch-up."
+header:
+  teaser: /images/posts/november-log-cover.webp
+  teaser_alt: "A timeline from October 17 to November 30: more than a month of blank space, then several colored markers between November 18 and 23, with waves running underneath the line."
+  teaser_caption: "Cover: the notes written between October 17 and November 23. Over a month is blank, but the waves under the line never stopped."
 ---
 
 My last note was in mid-October. I did a fair amount of work since then, but most of it stayed in repositories and chat logs. This is a short catch-up; I will write up the parts worth expanding separately.

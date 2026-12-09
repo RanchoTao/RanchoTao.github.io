@@ -5,6 +5,7 @@ permalink: /posts/2026/07/research-log-001/
 lang: zh
 header:
   teaser: /images/posts/blog20260725.webp
+  teaser_alt: "从太空看到的地球边缘，上方写着“Hello, world!”。"
 tags:
   - 研究
   - 人工智能
