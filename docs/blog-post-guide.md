@@ -20,6 +20,8 @@ categories:
 excerpt: "Toward a minimal formal definition of digital life."
 header:
   teaser: /images/posts/digital-life-cover.webp
+  teaser_alt: "One sentence saying what the image shows."
+  teaser_caption: "Cover: one or two sentences linking the image to the post."
 ---
 ```
 
@@ -27,17 +29,52 @@ header:
 Jekyll's generated excerpt is used. The theme defaults enable the article layout,
 author profile, and calculated reading time automatically.
 
-## Cover images
+## Images are required
 
-Store local cover files in `images/posts/` and reference them with a root-relative
-path as shown above. Use a 16:9 image (1600 × 900 px is a useful working size),
-compress it before committing, and prefer WebP for photographic or rendered
-images. A descriptive image is best, but avoid putting essential information only
-inside the image.
+Every post must have its own cover image. The cover appears on the notes card,
+at the top of the article (with `teaser_caption` under it) and as the share
+preview on X, WeChat and other platforms. A post without a proper cover fails
+`tools/check_post_images.py`, and the deploy workflow stops, so it never goes
+live with a placeholder.
 
-The card chooses `header.teaser` first, then `image`, then
-`images/posts/default-cover.svg`. Posts without a cover therefore remain complete
-and do not show a broken-image placeholder.
+The rules the check enforces:
+
+- `header.teaser` points to a file in `images/posts/`; never the placeholder
+  `default-cover.svg`.
+- WebP, JPEG or PNG; 16:9; at least 960 × 540 (use 1600 × 900); at most 600 KB.
+- In colour. Black-and-white or greyscale images are not allowed, in covers or
+  in the body.
+- One cover per post. The Chinese and `-en` versions of the same post may share it.
+
+It also warns when `teaser_alt` is missing, and when a long post (over about
+1,500 Chinese characters or 600 English words) has no image in the body. When a
+post explains a structure, a process or some data, add a figure for it; store
+it in `images/posts/` and use a Markdown image with alt text.
+
+Run the check before committing:
+
+```bash
+pip install pillow pyyaml
+python tools/check_post_images.py
+```
+
+### Making a cover
+
+Draw what the post is actually about: its formula, structure or process, a real
+screenshot, or your own colour photo. No unrelated stock images and nothing you
+don't have the rights to.
+
+`tools/covers/make_covers.py` draws the existing covers with one shared style
+(dark base, one accent colour, a small formula or label at the bottom left). To
+add one, write a motif function next to the existing ones, register it in
+`COVERS`, and run:
+
+```bash
+python tools/covers/make_covers.py your-slug
+```
+
+It writes `images/posts/your-slug-cover.webp`. It needs Pillow and Chrome or
+Edge (set `CHROME=/path/to/browser` if it is not found).
 
 ## Preview locally
 

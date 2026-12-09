@@ -12,6 +12,10 @@ tags:
   - Open Source
   - AI
 excerpt: "I set an AI loose on P vs NP for a night. What came out was not a proof, but my first real open-source contribution: a reviewed, approved Lean formalization."
+header:
+  teaser: /images/posts/from-p-vs-np-to-a-pull-request-cover.webp
+  teaser_alt: "On the left, the 2×2 seed matrix (+ + / + −); its fifth Kronecker power is the 32×32 Walsh–Hadamard matrix on the right, with a few cells highlighted in green."
+  teaser_caption: "Cover (schematic): the Walsh–Hadamard matrix H₃₂ is the fifth Kronecker power of a 2×2 seed. The green cells stand for a few edits: not being rigid means that changing only a small fraction of the entries is enough to make the rank drop sharply."
 ---
 
 At 1:30 a.m. on November 23 I posted on WeChat: "Can't wait any longer. Starting to prove P = NP. Wait for good news."

@@ -152,6 +152,9 @@ exclude:
   - package.json
   - tmp
   - vendor
+  - tools
+  - AGENTS.md
+  - CLAUDE.md
 keep_files:
   - .git
   - .svn

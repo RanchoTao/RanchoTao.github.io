@@ -9,6 +9,10 @@ tags:
   - Time management
   - Method
 excerpt: "I listed everything I was doing or wanted to do and got close to two hundred items. My problem is not a lack of time. It is ordering and closing things out."
+header:
+  teaser: /images/posts/pruning-the-list-cover.webp
+  teaser_alt: "A tree with nearly two hundred leaves. Most branches are cut back and fade to gray; only three main branches, blue, orange and green, stay lit, each ending in three leaves."
+  teaser_caption: "Cover: a list of nearly two hundred items cut back to three main lines, study (blue), career (orange) and health (green), each with only a few live items."
 ---
 
 A few days ago I wrote down everything I am working on, everything I have promised someone, and everything I "want to do someday".

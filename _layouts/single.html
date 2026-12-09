@@ -52,6 +52,8 @@ layout: default
         </header>
       {% endunless %}
 
+      {% include post-cover.html %}
+
       <section class="page__content" itemprop="text">
         {{ content }}
         {% if page.link %}<div><a href="{{ page.link }}" class="btn">{{ labels.direct_link }}</a></div>{% endif %}
