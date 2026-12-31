@@ -11,6 +11,9 @@ en:
   - key: notes
     title: Notes
     url: /notes/
+  - key: status
+    title: Stats
+    url: /status/
   - key: links
     title: Links
     url: /links/
@@ -28,6 +31,9 @@ zh:
   - key: notes
     title: 笔记
     url: /zh/notes/
+  - key: status
+    title: 属性
+    url: /zh/status/
   - key: links
     title: 友链
     url: /zh/links/

@@ -21,7 +21,6 @@ redirect_from:
     <a class="btn btn--primary" href="https://github.com/RanchoTao">GitHub</a>
     <a class="btn" href="{{ '/zh/notes/' | relative_url }}">文章</a>
     <a class="btn" href="{{ '/zh/cv/' | relative_url }}">简历</a>
-    <a class="btn" href="{{ '/zh/status/' | relative_url }}">属性面板</a>
   </p>
 </section>
 

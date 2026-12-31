@@ -22,7 +22,6 @@ redirect_from:
     <a class="btn btn--primary" href="https://github.com/RanchoTao">GitHub</a>
     <a class="btn" href="{{ '/notes/' | relative_url }}">Notes</a>
     <a class="btn" href="{{ '/cv/' | relative_url }}">CV</a>
-    <a class="btn" href="{{ '/status/' | relative_url }}">Player Stats</a>
   </p>
 </section>
 
