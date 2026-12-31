@@ -1,0 +1,86 @@
+# Update the snapshot only when a new record is published.
+as_of: "2026-12-31"
+day: 0
+zh:
+  title: 成神之路
+  name: 兰澈
+  role: 数学与人工智能本科生
+  question: 给一个普通本科生 365 天和不限量的 AI，他能走多远？
+  rule: 平时用 AI 学习，测试时独立作答。每次更新都留下能核对的结果。
+  panel: 属性面板
+  current: 当前记录
+  goal: 年度目标
+  more: 如何验收
+  next: 下一步
+  history: 挑战前的作品
+  note: 天数按记录日期计算。已有作品单列，不计入 2027 年成绩。
+en:
+  title: The 365-Day Challenge
+  name: Rancho Tao
+  role: Mathematics & AI undergraduate
+  question: How far can an ordinary student go with unlimited AI access and 365 days?
+  rule: I use AI to learn, take tests on my own and share results I can document.
+  panel: Player stats
+  current: On record
+  goal: 2027 goal
+  more: How I measure it
+  next: Next step
+  history: Before the challenge
+  note: Day count reflects the snapshot date. Prior work is excluded from 2027 results.
+tracks:
+  - id: math
+    icon: "M18 5H5l7 7-7 7h13v-3M18 5v3"
+    zh:
+      label: 数学
+      goal: 丘赛金牌
+      current: 待测
+      test: 以丘成桐大学生数学竞赛官方获奖名单为准。模拟卷成绩单列。
+      next: 用 60 分钟闭卷做两道高代证明题，保留原稿，记录独立完成了几道。
+    en:
+      label: Mathematics
+      goal: Yau gold medal
+      current: Untested
+      test: Count gold medals from the official Yau competition results. Keep mock scores separate.
+      next: Attempt two linear algebra proofs in 60 minutes, closed book. Save the work and count complete proofs.
+  - id: code
+    icon: "M7 7l-5 5 5 5M17 7l5 5-5 5M14 4l-4 16"
+    zh:
+      label: 编程
+      goal: Codeforces Grandmaster
+      current: Rating 待核实
+      test: 以 Codeforces 个人主页的最高正式称号为准。练习和虚拟赛只记录独立通过题数。
+      next: 关掉 AI 补全，用 C++ 独立做一场 90 分钟虚拟赛，再用 Python 复写一道题。
+    en:
+      label: Programming
+      goal: Codeforces Grandmaster
+      current: Rating unverified
+      test: Use the highest official rank on my Codeforces profile. Track practice and virtual solves separately.
+      next: Disable AI completion, try a 90-minute virtual contest in C++ and rewrite one solution in Python.
+  - id: research
+    icon: "M9 3h6M10 3v7l-6 9q-1 2 2 2h12q3 0 2-2l-6-9V3M8 14h8"
+    zh:
+      label: 科研
+      goal: ICLR · ICML · NeurIPS
+      current: 录用情况待核实
+      test: 三场会议分别记录主会录用，以官方结果为准。预印本、投稿和评审进度单列。
+      next: 从预训练研究里选一张主图，固定数据和随机种子，独立复跑并报告差值。
+    en:
+      label: Research
+      goal: ICLR · ICML · NeurIPS
+      current: Acceptances unverified
+      test: Track main-track acceptances at each conference using official decisions. Log preprints and submissions separately.
+      next: Reproduce one key plot from my pretraining work with fixed data and seed. Report the difference.
+  - id: income
+    icon: "M4 5l8 8 8-8M5 13h14M5 17h14M12 13v8"
+    zh:
+      label: 商业
+      goal: 年入 100 万元
+      current: 金额未披露
+      test: 按 2027 年个人实际收到的收入统计，扣除退款。意向、合同额和浮盈不计入，公开时只用汇总数。
+      next: 找一位潜在用户试用 Visual Deadline，记录对方愿意为哪项功能付费。
+    en:
+      label: Business
+      goal: ¥1,000,000 in annual income
+      current: Undisclosed
+      test: Track personal income received in 2027, less refunds. Exclude promises, contract values and unrealized gains. Share totals only.
+      next: Watch a potential user try Visual Deadline and ask which feature, if any, they would pay for.

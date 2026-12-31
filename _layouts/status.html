@@ -1,0 +1,84 @@
+---
+layout: default
+---
+{% assign snapshot = site.data.status %}
+{% assign copy = snapshot[page.lang] %}
+<link rel="stylesheet" href="{{ '/assets/css/status.css' | relative_url }}">
+<main class="quest">
+  <header class="quest-hero">
+    <div class="quest-status">
+      <span>2027 &nbsp; / &nbsp; {{ copy.title }}</span>
+      <time datetime="{{ snapshot.as_of }}">{{ snapshot.as_of }}</time>
+    </div>
+    <div class="quest-intro">
+      <p class="quest-day">DAY <b>{{ snapshot.day }}</b> / 365</p>
+      <h1>{{ copy.name }}</h1>
+      <p class="quest-role">{{ copy.role }}</p>
+      <p class="quest-question">{{ copy.question }}</p>
+      <p class="quest-rule">{{ copy.rule }}</p>
+    </div>
+    <svg class="quest-seal" viewBox="-210 -166 420 332" fill="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="q-ice" x1="0" y1="0" x2="1" y2="1">
+          <stop stop-color="#efffff"/><stop offset=".42" stop-color="#70ecff"/><stop offset="1" stop-color="#2360ff"/>
+        </linearGradient>
+        <linearGradient id="q-deep" x1=".2" x2=".75" y2="1">
+          <stop stop-color="#4fa9ff"/><stop offset=".48" stop-color="#1032a3"/><stop offset="1" stop-color="#8583ff"/>
+        </linearGradient>
+        <path id="q-star" d="M0-10 1.6-1.6 10 0 1.6 1.6 0 10-1.6 1.6-10 0-1.6-1.6Z" fill="#c1ffff"/>
+      </defs>
+      <g stroke="#72dfff" stroke-width=".8">
+        <circle r="139" opacity=".25"/><circle r="134" stroke-dasharray="1 6.016" stroke-width="4" opacity=".55"/>
+        <circle r="116" opacity=".42" stroke-dasharray="128 54" transform="rotate(15)"/>
+        <path d="M0-152 132 76H-132Z M0 152 132-76H-132Z" opacity=".22"/>
+        <ellipse rx="188" ry="48" transform="rotate(-21)" opacity=".62"/>
+        <ellipse rx="168" ry="38" transform="rotate(21)" opacity=".28"/>
+      </g>
+      <g class="quest-shard" stroke="#a7f9ff" stroke-width=".7" stroke-linejoin="round">
+        <path d="M0-108 63-8 0 107-63-8Z" fill="url(#q-deep)"/>
+        <path d="M0-108-63-8-18 10Z" fill="url(#q-ice)"/>
+        <path d="M0-108 63-8 19-22Z" fill="#428bff"/>
+        <path d="M0-108 19-22-18 10Z" fill="url(#q-deep)"/>
+        <path d="M19-22 63-8 0 107Z" fill="url(#q-ice)"/>
+        <path d="M-63-8-18 10 0 107Z" fill="#235ae5"/>
+        <path d="M-18 10 19-22 0 107Z" fill="url(#q-deep)"/>
+        <path d="M-63-8 0 32 63-8 0-37Z" fill="#8dfaff" fill-opacity=".28"/>
+        <path d="M0-37 0 32M-18 10 63-8" opacity=".66"/>
+      </g>
+      <use href="#q-star" x="-18" y="10"/><use href="#q-star" x="112" y="-82"/>
+      <use href="#q-star" x="-121" y="68"/><use href="#q-star" x="0" y="-108"/>
+      <g fill="#9df6ff"><circle cx="145" cy="-27" r="2"/><circle cx="-94" cy="-62" r="2"/><circle cx="81" cy="76" r="1.6"/><circle cx="-160" cy="28" r="1.5"/></g>
+    </svg>
+  </header>
+  <div class="quest-heading">
+    <h2>{{ copy.panel }}</h2>
+    <span>STATUS &nbsp; / &nbsp; 01–04</span>
+  </div>
+  <div class="quest-grid">
+    {% for item in snapshot.tracks %}
+      {% assign track = item[page.lang] %}
+      <article class="quest-track quest-{{ item.id }}">
+        <div class="quest-name">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="{{ item.icon }}"/></svg>
+          <h3>{{ track.label }}</h3><span>0{{ forloop.index }}</span>
+        </div>
+        <dl>
+          <div><dt>{{ copy.goal }}</dt><dd>{{ track.goal }}</dd></div>
+          <div><dt>{{ copy.current }}</dt><dd>{{ track.current }}</dd></div>
+        </dl>
+        <details>
+          <summary>{{ copy.more }}<span aria-hidden="true"></span></summary>
+          <p>{{ track.test }}</p>
+          <p><b>{{ copy.next }}</b> {{ track.next }}</p>
+        </details>
+      </article>
+    {% endfor %}
+  </div>
+  <aside class="quest-history">
+    <h2>{{ copy.history }}</h2>
+    <a href="https://arxiv.org/abs/2610.01165">Persistent Depth Ordering ↗</a>
+    <a href="https://arxiv.org/abs/2610.27474">Parameter Gradient Flows ↗</a>
+    <a href="https://visualdeadline.com">Visual Deadline ↗</a>
+  </aside>
+  <p class="quest-note">{{ copy.note }}</p>
+</main>
